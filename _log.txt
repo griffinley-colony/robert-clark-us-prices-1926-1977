@@ -1,0 +1,11 @@
+=== command 1: node make.js
+page 213 cells that are not a number: 1955 Navy beans = NA
+food-prices-1926-1970.csv: 720 rows
+food-prices-1971-1977.csv: 364 rows
+gasoline-1929-1977.csv: 49 rows
+stamp-and-minimum-wage.csv: 22 rows
+new-house-prices-1963-1977.csv: 15 rows
+1957 bread 18.8 lb, 1957 potatoes 57.1 10 lb, 1957 sugar 55.2 5 lb
+1977 coffee 347.2, 1977 gasoline 62.2, 1977 house median 48800
+done
+=== command 1 ended with return code 0
